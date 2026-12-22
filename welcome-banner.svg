@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-label="Welcome aboard. I'm Abdullah Titu. I build small satellites, telemetry systems and robots.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-label="Abdullah Titu. Embedded systems and small satellite developer, Bangladesh.">
 <defs>
 <radialGradient id="p" cx=".32" cy=".25" r=".8"><stop offset="0" stop-color="#5b9fc4"/><stop offset=".45" stop-color="#1f5277"/><stop offset="1" stop-color="#061221"/></radialGradient>
 <radialGradient id="g"><stop offset=".8" stop-color="#6fb7dc" stop-opacity=".32"/><stop offset="1" stop-color="#6fb7dc" stop-opacity="0"/></radialGradient>
@@ -18,8 +18,8 @@ text{font-family:"Segoe UI",Helvetica,Arial,sans-serif}
 <g clip-path="url(#c)" fill="none" stroke="#d5ebf5" stroke-linecap="round" opacity=".2"><path stroke-width="9" d="M850 190q70-26 130 0t130-8"/><path stroke-width="5" d="M870 225q60 18 120 0t110 10"/><path stroke-width="12" d="M850 285q80-22 140 4t120-10"/></g>
 <path d="M770 295A212 62 -17 0 1 1170 175A212 62 -17 0 1 770 295" fill="none" stroke="#f2b35e" stroke-opacity=".45" stroke-dasharray="3 7"/>
 <g class="s"><rect x="-32" y="-7" width="20" height="14" fill="#2f6fa3" stroke="#a9d3ec"/><rect x="12" y="-7" width="20" height="14" fill="#2f6fa3" stroke="#a9d3ec"/><rect x="-11" y="-11" width="22" height="22" rx="2" fill="#f2b35e"/><rect x="-5" y="-5" width="10" height="10" fill="#5a3a12"/><path d="M0-11V-24" stroke="#e8f1f8" stroke-width="1.5"/></g>
-<text x="70" y="140" fill="#f2b35e" font-size="28">Welcome aboard</text>
-<text x="66" y="222" fill="#fff" font-size="68" font-weight="700">I'm Abdullah Titu</text>
-<text x="70" y="277" fill="#c4d5e3" font-size="27">I build small satellites, telemetry</text>
-<text x="70" y="313" fill="#c4d5e3" font-size="27">systems and robots in Bangladesh.</text>
+<text x="70" y="140" fill="#f2b35e" font-size="28">Welcome</text>
+<text x="66" y="222" fill="#fff" font-size="68" font-weight="700">Abdullah Titu</text>
+<text x="70" y="277" fill="#c4d5e3" font-size="27">Embedded systems and small satellites</text>
+<text x="70" y="313" fill="#c4d5e3" font-size="27">Bangladesh</text>
 </svg>

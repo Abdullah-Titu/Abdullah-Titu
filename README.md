@@ -1,44 +1,49 @@
-![Welcome aboard. I'm Abdullah Titu. I build small satellites, telemetry systems and robots in Bangladesh.](./welcome-banner.svg)
+![Abdullah Titu. Embedded systems and small satellite developer, Bangladesh.](./welcome-banner.svg)
 
-I taught myself electronics and programming, starting with an Arduino Uno I won in a competition. When I couldn't get a 3D-printed robot chassis, I built one from PVC board.
+I design embedded systems for small-satellite education, from sensor firmware and radio links to ground station software. I am self-taught in electronics and programming, and I train students in robotics and satellite technology.
 
-## 🛰️ Current mission: DelX
+## DelX
 
-DelX is an educational CubeSat-inspired platform. It reads onboard sensors, sends the data over a radio link, and shows it live on the ground. I'm preparing it for open-source release.
+DelX is an educational, CubeSat-inspired telemetry platform. It collects sensor, position and power data, transmits it over a 433 MHz LoRa link, and displays it live in desktop ground software.
 
-![DelX signal path: satellite prototype to ground station to Mission Control](./signal-path.svg)
+![DelX signal path: prototype to ground station to Mission Control](./signal-path.svg)
 
-DelX was previously named FavSat 2.0. It is a learning prototype and has not flown in space.
+| Subsystem | Implementation |
+|---|---|
+| Flight computer | STM32F411CEU6 |
+| Communication | LoRa SX1278, 433 MHz |
+| Orientation and position | MPU9250, u-blox NEO-M8N GPS |
+| Environment | BME280, VEML7700, GY-ML8511, MQ-7 |
+| Power monitoring | INA219 |
+| Ground station | Arduino Uno with SX1278 receiver |
+| Ground software | DelX Mission Control |
 
-## 🚀 Other projects
+**Status:** in development, with an open-source release in preparation. DelX is an educational prototype and is not flight-qualified. It was previously named FavSat 2.0.
 
-| Project | What it does | Built with |
+## Technical skills
+
+| Area | Tools |
+|---|---|
+| Firmware | Embedded C/C++, Arduino IDE, ST-Link |
+| Hardware | STM32, Arduino, LoRa, GPS, I2C sensors |
+| Data visualization | Processing |
+| Fabrication | 3D printing and prototyping |
+
+## Awards
+
+| Year | Award | Competition |
 |---|---|---|
-| **CanSat** | Measures the atmosphere from a can-sized payload and shares the DelX radio link | STM32F411, BME688, VEML7700 |
-| **Bluetooth motor control** | Drives two high-current motors for mobile robots | Arduino, 2x BTS7960 |
+| 2026 | Champion | 47th National Science and Technology Week, Bangladesh |
+| 2025 | Gold Medal, Creative Category, Senior Group | 27th International Robot Olympiad |
+| 2025 | Champion | 46th National Science and Technology Week, Bangladesh |
+| 2024 | National Bronze Medal, Future Innovators | World Robot Olympiad Bangladesh |
 
-## 🔧 Onboard systems
+## Experience
 
-- **Firmware:** embedded C/C++, Arduino IDE, ST-Link
-- **Hardware:** STM32, Arduino, LoRa, GPS, I2C sensors
-- **Visualization:** Processing
-- **Fabrication:** 3D printing and prototyping
+- **Mentor**, Bangladesh Robot Olympiad international team
+- **Student satellite trainer**, Bangladesh Robot Olympiad
+- **Founder**, DelX 3D, a 3D-printing and prototyping service
 
-## 🏅 Mission log
+## Contact
 
-- **2026:** Champion, 47th National Science and Technology Week, Bangladesh
-- **2025:** Gold Medal, Creative Category (Senior), 27th International Robot Olympiad
-- **2025:** Champion, 46th National Science and Technology Week, Bangladesh
-- **2024:** National Bronze Medal, Future Innovators, WRO Bangladesh
-
-## 👨‍🚀 Crew training
-
-- Mentor, Bangladesh Robot Olympiad international team
-- Student satellite trainer, Bangladesh Robot Olympiad
-- Founder, DelX 3D, a 3D-printing and prototyping service
-
-## 📡 Open a channel
-
-[Connect with me on LinkedIn](https://www.linkedin.com/in/abdullahtitu)
-
-![Thanks for visiting](./footer.svg)
+[LinkedIn](https://www.linkedin.com/in/abdullahtitu)
