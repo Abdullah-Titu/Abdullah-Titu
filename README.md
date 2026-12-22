@@ -1,14 +1,18 @@
 ![Abdullah Titu. Embedded systems and small satellites, Bangladesh.](./profile-banner.svg)
 
-## About me
+## About Me
 
-I am a self-taught engineer from Bangladesh, working in embedded systems, robotics and small-satellite technology.
+I’m a robotics and aerospace enthusiast, engineer, innovator, and entrepreneur from Bangladesh. My work revolves around robotics, embedded systems, satellite technology, and 3D printing.
 
-I grew up in a village with little access to robotics equipment. My first Arduino Uno was a competition prize, and I learned electronics and programming by building, testing and reading documentation. When I had no 3D printer for a robot chassis, I made one from PVC board.
+I’m a Gold Medalist in the Creative Category, Senior Group, at the 27th International Robot Olympiad 2025, a National Bronze Medalist at WRO Bangladesh 2024, and a champion at the 46th and 47th National Science and Technology Weeks (2025 and 2026).
 
-Today I mentor Bangladesh's international robot olympiad team, teach robotics and satellite technology to students, and run a 3D-printing business.
+Beyond competitions, I work as a robotics trainer and Student Satellite Learning mentor with Bangladesh Robot Olympiad. I also mentor members of the Bangladesh international robotics team, helping young innovators develop their technical skills and explore engineering.
 
-**Interests:** aerospace engineering, robotics, embedded systems, space systems
+My engineering projects include FavSat 2.0, a CubeSat-inspired platform focused on satellite telemetry and environmental monitoring. I’m particularly interested in aerospace systems, microcontrollers, sensor integration, wireless communication, and experimental engineering.
+
+Alongside my technical work, I run a 3D-printing business, where I work on turning concepts and designs into physical products.
+
+I enjoy building, experimenting, solving engineering problems, and exploring ideas that push the boundaries of what I can create. My long-term goal is to contribute to robotics and aerospace technology while helping develop the next generation of innovators in Bangladesh.
 
 ## Experience
 
