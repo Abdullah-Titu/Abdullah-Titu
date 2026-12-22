@@ -1,4 +1,4 @@
-![Abdullah Titu. Embedded systems and small satellite developer, Bangladesh.](./welcome-banner.svg)
+![Abdullah Titu. Embedded systems and small satellite developer, Bangladesh.](./profile-banner.svg)
 
 I design embedded systems for small-satellite education, from sensor firmware and radio links to ground station software. I am self-taught in electronics and programming, and I train students in robotics and satellite technology.
 
