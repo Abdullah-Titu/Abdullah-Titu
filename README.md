@@ -2,7 +2,7 @@
 
 # Mohammad Abdullah Al Titu
 
-I'm Mohammad Abdullah Al Titu (Abdullah Titu), a robotics and embedded systems engineer from Bangladesh and gold medalist at the 27th International Robot Olympiad 2025.
+I'm Mohammad Abdullah Al Titu (Abdullah Titu), a NanoSat developer, 3D printing expert and robotics engineer from Bangladesh, and gold medalist at the 27th International Robot Olympiad 2025.
 
 ## About Me
 
