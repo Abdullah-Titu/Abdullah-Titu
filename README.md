@@ -10,7 +10,7 @@ I’m a robotics and aerospace enthusiast, engineer, innovator, and entrepreneur
 
 I’m a Gold Medalist in the Creative Category, Senior Group, at the 27th International Robot Olympiad 2025, a National Bronze Medalist at WRO Bangladesh 2024, and won first place (2025, FavSat 2.0) and second place (2026, Nano Satellite: Del-X Series) in the Senior Group at the National Science and Technology Week.
 
-Beyond competitions, I work as a robotics trainer and Student Satellite Learning mentor with Bangladesh Robot Olympiad. I also mentor members of the Bangladesh international robotics team, helping young innovators develop their technical skills and explore engineering.
+Beyond competitions, I work as a robotics trainer and teach students satellite technology through my own independent initiative. I also mentor members of the Bangladesh international robotics team, helping young innovators develop their technical skills and explore engineering.
 
 My engineering projects include FavSat 2.0, a CubeSat-inspired platform focused on satellite telemetry and environmental monitoring. I’m particularly interested in aerospace systems, microcontrollers, sensor integration, wireless communication, and experimental engineering.
 
@@ -21,7 +21,7 @@ I enjoy building, experimenting, solving engineering problems, and exploring ide
 ## Experience
 
 - **Mentor**, Bangladesh Robot Olympiad international team
-- **Student satellite trainer**, Bangladesh Robot Olympiad
+- **Satellite educator**, through my own independent initiative
 - **Robotics trainer** for children
 - **Founder**, DelX 3D, a 3D-printing and prototyping service
 
