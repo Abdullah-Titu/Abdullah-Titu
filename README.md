@@ -22,7 +22,7 @@ I enjoy building, experimenting, solving engineering problems, and exploring ide
 
 - **Mentor**, Bangladesh Robot Olympiad international team
 - **Satellite educator**, through my own independent initiative
-- **Robotics trainer** for children
+- **Robotics trainer**, teaching robotics to students ([photos](https://abdullah-titu.github.io/#experience))
 - **Founder**, DelX 3D, a 3D-printing and prototyping service
 
 ## Awards
@@ -39,6 +39,10 @@ I enjoy building, experimenting, solving engineering problems, and exploring ide
 - **Programming:** embedded C/C++, Processing
 - **Hardware:** STM32, Arduino, LoRa, GPS, sensor integration
 - **Fabrication:** 3D printing and prototyping
+
+## Training
+
+- **3D printing, entrepreneurship and Raspberry Pi**, University of Dhaka, arranged with KOICA (2026). A 3-day program, 8 hours a day.
 
 ## Contact
 
